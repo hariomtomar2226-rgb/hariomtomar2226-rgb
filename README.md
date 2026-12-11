@@ -6,7 +6,7 @@
 
 
 
-HARIOM TOMAR |DATA ANALYST 
+HARIOM TOMAR |DATA ANALYST| LOOKING FOR MISSING PIECE
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/hariomtomar2226-rgb/hariomtomar2226-rgb/main/assets/Linkdin%20Cover%20Page%20_copy2.png"
